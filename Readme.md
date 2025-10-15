@@ -47,7 +47,7 @@ pip install pandas-stubs
 pip install haversine
 ```
 
-To run the project, you will also need a dataset. You can download them from the [releases](#TODO).
+To run the project, you will also need a dataset. You can download them from the [releases](https://github.com/HugoTHOLLON/pathfinding-algorithm-project/releases).
 In this report, we used the following files:
 
 - `data_ariege/osm_nodes.csv`
